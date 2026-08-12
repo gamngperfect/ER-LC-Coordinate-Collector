@@ -47,9 +47,7 @@ A typical project can look like this:
 ERLC-Coordinate-Collector/
 │
 ├── collector.py
-├── Config.py
-├── erlc_cache.json
-└── erlc_cord.py
+└── Config.py
 ```
 
 The generated `.json` and `.py` files do not need to exist before running the collector. They will be created automatically when needed.
